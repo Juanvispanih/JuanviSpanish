@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mapa 3D de Círculos Conectados</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside id="panel">
+        <h1>Mapa 3D</h1>
+        <p>
+          Rueda: zoom · Clic derecho + arrastrar: rotar cámara · Clic derecho corto:
+          crear círculo.
+        </p>
+
+        <section>
+          <h2>Nodo seleccionado</h2>
+          <label>
+            Nombre
+            <input id="nameInput" type="text" placeholder="Nombre del círculo" />
+          </label>
+          <label>
+            Descripción
+            <textarea
+              id="descriptionInput"
+              placeholder="Descripción del círculo"
+            ></textarea>
+          </label>
+          <div class="buttons">
+            <button id="saveBtn">Guardar cambios</button>
+            <button id="connectBtn">Conectar con otro</button>
+          </div>
+          <p id="selectedHint">No hay nodo seleccionado.</p>
+        </section>
+
+        <section>
+          <h2>Instrucciones rápidas</h2>
+          <ol>
+            <li>Clic derecho sobre el espacio para crear un nuevo círculo.</li>
+            <li>Clic izquierdo en un círculo para seleccionarlo.</li>
+            <li>Edita nombre y descripción y pulsa "Guardar cambios".</li>
+            <li>
+              Para conectar: selecciona un nodo, pulsa "Conectar con otro" y haz
+              clic en otro nodo.
+            </li>
+          </ol>
+        </section>
+      </aside>
+      <main>
+        <canvas id="sceneCanvas"></canvas>
+      </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
